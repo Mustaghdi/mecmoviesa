@@ -1,1 +1,169 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
 
+<head>
+
+<meta charset="UTF-8">
+
+<title>
+M1.1 الإجهاد العمودي والقص والتحمل
+</title>
+
+<style>
+
+body{
+font-family:Tahoma;
+background:#f4f6f8;
+max-width:900px;
+margin:auto;
+padding:20px;
+line-height:1.8;
+}
+
+.card{
+background:white;
+padding:20px;
+margin-top:20px;
+border-radius:10px;
+}
+
+h1{
+color:#003366;
+}
+
+button{
+padding:10px 20px;
+margin:5px;
+background:#00509e;
+color:white;
+border:none;
+border-radius:6px;
+cursor:pointer;
+}
+
+#result{
+font-size:20px;
+font-weight:bold;
+margin-top:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>
+
+M1.1
+
+الإجهاد العمودي والقص والتحمل
+
+</h1>
+
+<div class="card">
+
+<h2>
+🎯 المهمة
+</h2>
+
+<p>
+
+يريد مهندس الإنشاء التأكد من سلامة عنصر إنشائي
+في الجسر الجديد.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>
+📘 النظرية
+</h2>
+
+<p>
+
+الإجهاد العمودي:
+
+σ = P / A
+
+</p>
+
+<p>
+
+القوة ÷ المساحة
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>
+❓ اختبار سريع
+</h2>
+
+<p>
+
+إذا كانت:
+
+P = 10 kN
+
+و
+
+A = 100 mm²
+
+فما قيمة الإجهاد؟
+
+</p>
+
+<button onclick="correct()">
+
+100 MPa
+
+</button>
+
+<button onclick="wrong()">
+
+10 MPa
+
+</button>
+
+<button onclick="wrong()">
+
+50 MPa
+
+</button>
+
+</div>
+
+<p id="result"></p>
+
+<script>
+
+function correct(){
+
+document
+.getElementById("result")
+.innerHTML =
+
+"🎉 أحسنت! +10 XP";
+
+}
+
+function wrong(){
+
+document
+.getElementById("result")
+.innerHTML =
+
+"😄 هذه الإجابة قد تجعل الجسر متوتراً قليلاً. حاول مرة أخرى.";
+
+}
+
+</script>
+
+</body>
+
+</html>
