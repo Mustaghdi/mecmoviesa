@@ -2,6 +2,7 @@
 <html lang="ar" dir="rtl">
 
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -17,9 +18,6 @@ MecMovies Arabic Edition
 --navy:#0B2545;
 --gold:#C9A227;
 --light:#F8F9FB;
---white:#FFFFFF;
---gray:#666666;
---border:#E5E7EB;
 }
 
 *{
@@ -38,128 +36,76 @@ line-height:1.8;
 .hero{
 background:var(--navy);
 color:white;
-padding:70px 20px;
+padding:60px 20px;
 text-align:center;
 }
 
 .hero h1{
-font-size:56px;
-font-weight:700;
-margin-bottom:15px;
+font-size:48px;
+margin-bottom:10px;
 }
 
 .hero h2{
-font-size:28px;
 font-weight:400;
-margin-bottom:20px;
-}
-
-.hero p{
-font-size:18px;
-max-width:900px;
-margin:auto;
 }
 
 .container{
 max-width:1300px;
 margin:auto;
-padding:40px 25px;
-}
-
-.stats{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:20px;
-margin-top:-50px;
-margin-bottom:50px;
-}
-
-.stat-card{
-background:white;
-padding:25px;
-border-radius:12px;
-box-shadow:0 4px 15px rgba(0,0,0,.08);
-text-align:center;
-}
-
-.stat-card h3{
-color:var(--navy);
-margin-bottom:10px;
-}
-
-.section-title{
-text-align:center;
-font-size:36px;
-color:var(--navy);
-margin-bottom:10px;
-}
-
-.section-subtitle{
-text-align:center;
-color:var(--gray);
-margin-bottom:40px;
+padding:40px 20px;
 }
 
 .chapter-grid{
 display:grid;
 grid-template-columns:
-repeat(auto-fit,minmax(330px,1fr));
+repeat(auto-fit,minmax(320px,1fr));
 gap:25px;
 }
 
 .chapter-card{
 background:white;
 padding:25px;
-border-radius:15px;
+border-radius:12px;
 border-top:5px solid var(--gold);
-box-shadow:0 4px 15px rgba(0,0,0,.08);
-transition:.3s;
-}
-
-.chapter-card:hover{
-transform:translateY(-5px);
+box-shadow:0 4px 12px rgba(0,0,0,0.08);
 }
 
 .chapter-number{
+font-size:14px;
+font-weight:bold;
 color:var(--gold);
-font-weight:700;
-font-size:15px;
 }
 
 .chapter-card h3{
 margin-top:10px;
-font-size:24px;
 color:var(--navy);
+font-size:24px;
 }
 
 .chapter-card h4{
 font-weight:400;
-color:#555;
+color:#666;
 margin-bottom:15px;
 }
 
 .chapter-card p{
 margin-bottom:20px;
+min-height:80px;
 }
 
 .btn{
 display:inline-block;
-padding:10px 24px;
+padding:10px 20px;
 background:var(--navy);
 color:white;
 text-decoration:none;
 border-radius:8px;
 }
 
-.btn:hover{
-background:#081C35;
-}
-
 footer{
-margin-top:70px;
-padding:30px;
 text-align:center;
-border-top:1px solid var(--border);
+padding:30px;
+margin-top:50px;
 color:#777;
 }
 
@@ -181,10 +127,8 @@ MecMovies Arabic Edition
 
 <p>
 
-منصة تعليمية تفاعلية لمقرر مقاومة المواد
-مبنية على فلسفة MecMovies التعليمية،
-مع محتوى عربي أكاديمي حديث وبيئة تعلم تفاعلية تدعم
-الفهم العميق للمفاهيم الهندسية.
+منصة تعليمية تفاعلية لمقاومة المواد
+والتحليل الإنشائي.
 
 </p>
 
@@ -192,56 +136,19 @@ MecMovies Arabic Edition
 
 <div class="container">
 
-<div class="stats">
-
-<div class="stat-card">
-<h3>الطالب</h3>
-<p>Engineering Student</p>
-</div>
-
-<div class="stat-card">
-<h3>التقدم الدراسي</h3>
-<p>0%</p>
-</div>
-
-<div class="stat-card">
-<h3>النقاط التعليمية</h3>
-<p>XP : 0</p>
-</div>
-
-<div class="stat-card">
-<h3>الإنجازات</h3>
-<p>لا توجد شارات بعد</p>
-</div>
-
-</div>
-
-<h2 class="section-title">
-الفصول الدراسية
-</h2>
-
-<p class="section-subtitle">
-اختر الفصل الذي ترغب في دراسته
-</p>
-
 <div class="chapter-grid">
 
 <div class="chapter-card">
 
-<div class="chapter-number">
-CHAPTER 1
-</div>
+<div class="chapter-number">CHAPTER 1</div>
 
-<h3>
-الإجهاد
-</h3>
+<h3>الإجهاد</h3>
 
-<h4>
-Stress
-</h4>
+<h4>Stress</h4>
 
 <p>
-13 وحدة تعليمية
+الإجهادات العمودية والقصية
+وتطبيقاتها الهندسية.
 </p>
 
 <a href="M1_1.html" class="btn">
@@ -252,20 +159,15 @@ Stress
 
 <div class="chapter-card">
 
-<div class="chapter-number">
-CHAPTER 2
-</div>
+<div class="chapter-number">CHAPTER 2</div>
 
-<h3>
-الانفعال
-</h3>
+<h3>الانفعال</h3>
 
-<h4>
-Strain
-</h4>
+<h4>Strain</h4>
 
 <p>
-قيد التطوير
+مفاهيم التشوه والانفعالات
+في العناصر الإنشائية.
 </p>
 
 <a href="#" class="btn">
@@ -276,20 +178,14 @@ Strain
 
 <div class="chapter-card">
 
-<div class="chapter-number">
-CHAPTER 3
-</div>
+<div class="chapter-number">CHAPTER 3</div>
 
-<h3>
-الخواص الميكانيكية للمواد
-</h3>
+<h3>الخواص الميكانيكية للمواد</h3>
 
-<h4>
-Mechanical Properties
-</h4>
+<h4>Mechanical Properties</h4>
 
 <p>
-قيد التطوير
+سلوك المواد تحت الأحمال المختلفة.
 </p>
 
 <a href="#" class="btn">
@@ -300,20 +196,15 @@ Mechanical Properties
 
 <div class="chapter-card">
 
-<div class="chapter-number">
-CHAPTER 4
-</div>
+<div class="chapter-number">CHAPTER 4</div>
 
-<h3>
-مفاهيم التصميم
-</h3>
+<h3>التشوه المحوري</h3>
 
-<h4>
-Design Concepts
-</h4>
+<h4>Axial Deformation</h4>
 
 <p>
-قيد التطوير
+استطالة وانكماش العناصر
+المحورية.
 </p>
 
 <a href="#" class="btn">
@@ -324,20 +215,15 @@ Design Concepts
 
 <div class="chapter-card">
 
-<div class="chapter-number">
-CHAPTER 5
-</div>
+<div class="chapter-number">CHAPTER 5</div>
 
-<h3>
-التشوه المحوري
-</h3>
+<h3>الالتواء</h3>
 
-<h4>
-Axial Deformation
-</h4>
+<h4>Torsion</h4>
 
 <p>
-قيد التطوير
+تحليل الأعمدة والمحاور
+المعرضة لعزوم الالتواء.
 </p>
 
 <a href="#" class="btn">
@@ -348,20 +234,146 @@ Axial Deformation
 
 <div class="chapter-card">
 
-<div class="chapter-number">
-CHAPTER 6
-</div>
+<div class="chapter-number">CHAPTER 6</div>
 
-<h3>
-الالتواء
-</h3>
+<h3>الانحناء</h3>
 
-<h4>
-Torsion
-</h4>
+<h4>Bending</h4>
 
 <p>
-قيد التطوير
+الإجهادات الناتجة عن عزوم الانحناء.
+</p>
+
+<a href="#" class="btn">
+قريباً
+</a>
+
+</div>
+
+<div class="chapter-card">
+
+<div class="chapter-number">CHAPTER 7</div>
+
+<h3>إجهاد القص في الجسور</h3>
+
+<h4>Shear Stress in Beams</h4>
+
+<p>
+دراسة توزيع إجهادات القص
+في المقاطع المختلفة.
+</p>
+
+<a href="#" class="btn">
+قريباً
+</a>
+
+</div>
+
+<div class="chapter-card">
+
+<div class="chapter-number">CHAPTER 8</div>
+
+<h3>انحرافات الجسور</h3>
+
+<h4>Beam Deflections</h4>
+
+<p>
+حساب الإزاحات والهبوطات
+للجسور.
+</p>
+
+<a href="#" class="btn">
+قريباً
+</a>
+
+</div>
+
+<div class="chapter-card">
+
+<div class="chapter-number">CHAPTER 9</div>
+
+<h3>الانبعاج</h3>
+
+<h4>Buckling of Columns</h4>
+
+<p>
+دراسة الاستقرار الإنشائي
+للأعمدة والحمل الحرج
+ومعادلة أويلر.
+</p>
+
+<a href="#" class="btn">
+قريباً
+</a>
+
+</div>
+
+<div class="chapter-card">
+
+<div class="chapter-number">CHAPTER 10</div>
+
+<h3>تحويلات الإجهاد</h3>
+
+<h4>Stress Transformations</h4>
+
+<p>
+دوائر مور وتحويلات الإجهادات.
+</p>
+
+<a href="#" class="btn">
+قريباً
+</a>
+
+</div>
+
+<div class="chapter-card">
+
+<div class="chapter-number">CHAPTER 11</div>
+
+<h3>تحويلات الانفعال</h3>
+
+<h4>Strain Transformations</h4>
+
+<p>
+تحويلات الانفعال ودوائر مور.
+</p>
+
+<a href="#" class="btn">
+قريباً
+</a>
+
+</div>
+
+<div class="chapter-card">
+
+<div class="chapter-number">CHAPTER 12</div>
+
+<h3>الأوعية الرقيقة</h3>
+
+<h4>Thin-Walled Pressure Vessels</h4>
+
+<p>
+الإجهادات في الخزانات
+والأوعية المضغوطة.
+</p>
+
+<a href="#" class="btn">
+قريباً
+</a>
+
+</div>
+
+<div class="chapter-card">
+
+<div class="chapter-number">CHAPTER 13</div>
+
+<h3>الأحمال المركبة</h3>
+
+<h4>Combined Loads</h4>
+
+<p>
+تحليل العناصر الإنشائية
+تحت تأثير أكثر من حمل.
 </p>
 
 <a href="#" class="btn">
@@ -383,4 +395,5 @@ University of Tripoli - Faculty of Engineering
 </footer>
 
 </body>
+
 </html>
