@@ -12,36 +12,121 @@ content="width=device-width, initial-scale=1.0">
 MecMovies Arabic Edition
 </title>
 
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
 <style>
 
-body{
-font-family:'Cairo', sans-serif;
-text-align:center;
-background:#f4f4f4;
-padding:50px;
-direction:rtl;
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
 }
 
-h1{
+body{
+font-family:'Cairo',sans-serif;
+background:#f5f7fa;
+color:#222;
+}
+
+header{
+background:#003366;
+color:white;
+text-align:center;
+padding:40px 20px;
+}
+
+header h1{
+font-size:48px;
+margin-bottom:10px;
+}
+
+header p{
+font-size:20px;
+}
+
+.profile{
+max-width:1200px;
+margin:30px auto;
+background:white;
+padding:20px;
+border-radius:15px;
+box-shadow:0 3px 12px rgba(0,0,0,.08);
+display:flex;
+justify-content:space-around;
+flex-wrap:wrap;
+}
+
+.profile div{
+font-size:20px;
+padding:10px;
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+padding:20px;
+}
+
+.section-title{
+font-size:30px;
+color:#003366;
+margin-bottom:20px;
+text-align:center;
+}
+
+.grid{
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(280px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 3px 15px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card h2{
+font-size:24px;
+margin-bottom:10px;
 color:#003366;
 }
 
-a{
+.card h3{
+font-size:18px;
+color:#666;
+margin-bottom:15px;
+}
+
+.card p{
+margin-bottom:15px;
+}
+
+.btn{
 display:inline-block;
-padding:15px 25px;
+padding:10px 20px;
 background:#00509e;
 color:white;
 text-decoration:none;
 border-radius:8px;
-margin-top:15px;
-min-width:400px;
-line-height:1.8;
-font-size:22px;
 }
 
-.student-card{
-margin:30px auto;
-font-size:22px;
+.btn:hover{
+background:#003366;
+}
+
+footer{
+text-align:center;
+padding:30px;
+margin-top:50px;
+color:#666;
 }
 
 </style>
@@ -50,147 +135,201 @@ font-size:22px;
 
 <body>
 
+<header>
+
 <h1>
 MecMovies Arabic Edition
 </h1>
 
-<h2>
-جامعة طرابلس
-</h2>
-
-<div class="student-card">
-
 <p>
-👤 الطالب: Engineering Student
+جامعة طرابلس - كلية الهندسة
 </p>
 
-<p>
-🏅 الإنجازات: لا توجد شارات بعد
-</p>
+</header>
 
-<p>
+<div class="profile">
+
+<div>
+👤 الطالب
+</div>
+
+<div>
 ⭐ XP : 0
-</p>
+</div>
+
+<div>
+🏅 لا توجد شارات بعد
+</div>
 
 </div>
 
-<a href="M1_1.html">
-📘 الفصل الأول: الإجهاد
+<div class="container">
+
+<h2 class="section-title">
+الفصول الدراسية
+</h2>
+
+<div class="grid">
+
+<div class="card">
+
+<h2>
+الفصل الأول
+</h2>
+
+<h3>
+الإجهاد
 <br>
 Stress
+</h3>
+
+<p>
+13 وحدة تعليمية
+</p>
+
+<a class="btn"
+href="M1_1.html">
+
+ابدأ الفصل
+
 </a>
 
-<br><br>
+</div>
 
-<a href="#">
-📘 الفصل الثاني: الانفعال
+<div class="card">
+
+<h2>
+الفصل الثاني
+</h2>
+
+<h3>
+الانفعال
 <br>
 Strain
+</h3>
+
+<p>
+قيد التطوير
+</p>
+
+<a class="btn"
+href="#">
+
+قريباً
+
 </a>
 
-<br><br>
+</div>
 
-<a href="#">
-📘 الفصل الثالث: الخواص الميكانيكية للمواد
+<div class="card">
+
+<h2>
+الفصل الثالث
+</h2>
+
+<h3>
+الخواص الميكانيكية
 <br>
 Mechanical Properties
+</h3>
+
+<p>
+قيد التطوير
+</p>
+
+<a class="btn"
+href="#">
+
+قريباً
+
 </a>
 
-<br><br>
+</div>
 
-<a href="#">
-📘 الفصل الرابع: مفاهيم التصميم
+<div class="card">
+
+<h2>
+الفصل الرابع
+</h2>
+
+<h3>
+مفاهيم التصميم
 <br>
 Design Concepts
+</h3>
+
+<p>
+قيد التطوير
+</p>
+
+<a class="btn"
+href="#">
+
+قريباً
+
 </a>
 
-<br><br>
+</div>
 
-<a href="#">
-📘 الفصل الخامس: التشوه المحوري
+<div class="card">
+
+<h2>
+الفصل الخامس
+</h2>
+
+<h3>
+التشوه المحوري
 <br>
 Axial Deformation
+</h3>
+
+<p>
+قيد التطوير
+</p>
+
+<a class="btn"
+href="#">
+
+قريباً
+
 </a>
 
-<br><br>
+</div>
 
-<a href="#">
-📘 الفصل السادس: الالتواء
+<div class="card">
+
+<h2>
+الفصل السادس
+</h2>
+
+<h3>
+الالتواء
 <br>
 Torsion
+</h3>
+
+<p>
+قيد التطوير
+</p>
+
+<a class="btn"
+href="#">
+
+قريباً
+
 </a>
 
-<br><br>
+</div>
 
-<a href="#">
-📘 الفصل السابع: اتزان الجسور
-<br>
-Equilibrium of Beams
-</a>
+</div>
 
-<br><br>
+</div>
 
-<a href="#">
-📘 الفصل الثامن: الانحناء
-<br>
-Bending
-</a>
+<footer>
 
-<br><br>
+MecMovies Arabic Edition © University of Tripoli
 
-<a href="#">
-📘 الفصل التاسع: إجهاد القص في الجسور
-<br>
-Shear Stress in Beams
-</a>
-
-<br><br>
-
-<a href="#">
-📘 الفصل العاشر: انحرافات الجسور
-<br>
-Beam Deflections
-</a>
-
-<br><br>
-
-<a href="#">
-📘 الفصل الحادي عشر: الجسور غير المحددة استاتيكياً
-<br>
-Statically Indeterminate Beams
-</a>
-
-<br><br>
-
-<a href="#">
-📘 الفصل الثاني عشر: تحويلات الإجهاد
-<br>
-Stress Transformations
-</a>
-
-<br><br>
-
-<a href="#">
-📘 الفصل الثالث عشر: تحويلات الانفعال
-<br>
-Strain Transformations
-</a>
-
-<br><br>
-
-<a href="#">
-📘 الفصل الرابع عشر: الأوعية الرقيقة
-<br>
-Thin-Walled Pressure Vessels
-</a>
-
-<br><br>
-
-<a href="#">
-📘 الفصل الخامس عشر: الأحمال المركبة
-<br>
-Combined Loads
-</a>
+</footer>
 
 </body>
 
